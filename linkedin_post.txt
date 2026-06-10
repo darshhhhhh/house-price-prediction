@@ -1,0 +1,18 @@
+🏠 Just finished my House Price Prediction ML project — from raw data to a live web app!
+
+Here's what I built:
+
+📊 Trained 5 regression models (Linear, Ridge, Lasso, Random Forest, Gradient Boosting) on 1,500 house records
+🔧 Built a complete preprocessing pipeline — handling missing values, feature engineering, and scaling
+📈 Achieved R² = 0.9164 with my best model (91.6% variance explained!)
+🌐 Deployed a Streamlit web app where you can input house features and get an instant price estimate
+
+Key takeaways:
+✅ Feature engineering matters — adding "house_age" and "total_rooms" improved model accuracy
+✅ Linear models can be surprisingly powerful on structured tabular data
+✅ GridSearchCV for hyperparameter tuning is a game changer
+
+🔗 GitHub: [link]
+🔗 Live demo: [Streamlit link]
+
+#MachineLearning #DataScience #Python #Sklearn #Streamlit #OpenToWork
