@@ -1,10 +1,10 @@
-# 🏠 House Price Prediction
+# House Price Prediction
 
 A complete end-to-end machine learning project that predicts residential house prices using regression models, feature engineering, and a Streamlit web application.
 
 ---
 
-## 📊 Results
+## Results
 
 | Model | MAE | RMSE | R² Score |
 |---|---|---|---|
@@ -18,7 +18,7 @@ A complete end-to-end machine learning project that predicts residential house p
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 house_price_prediction/
@@ -50,7 +50,7 @@ house_price_prediction/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the repository
 ```bash
@@ -77,7 +77,7 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 🔍 Features Used
+## Features Used
 
 | Feature | Description |
 |---|---|
@@ -98,7 +98,7 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 📈 Visualizations
+## Visualizations
 
 **EDA Overview**
 ![EDA](plots/01_eda_overview.png)
@@ -114,7 +114,7 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Python 3.10+**
 - **pandas** — data manipulation
@@ -125,7 +125,7 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 📦 Deploy on Streamlit Cloud (Free)
+## Deploy on Streamlit Cloud (Free)
 
 1. Push this repo to GitHub
 2. Go to [share.streamlit.io](https://share.streamlit.io)
@@ -134,7 +134,7 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 💡 Key Learnings
+## Key Learnings
 
 - Imputing missing values with median prevents data loss
 - Feature engineering (house age, total rooms) can improve model performance
@@ -144,6 +144,6 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## 📬 Contact
+## Contact
 
 Built by **Darshil Vaja** — [LinkedIn](https://linkedin.com/in/darshil-vaja) | [GitHub](https://github.com/darshhhhhh)
